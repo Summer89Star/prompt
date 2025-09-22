@@ -228,7 +228,7 @@ const quickReplies = ref(config.quickReplies)
 const toggleStreamMode = () => {
   isStreamMode.value = !isStreamMode.value
   // 可以选择将状态保存到本地存储
-  localStorage.setItem('yprompt_stream_mode', JSON.stringify(isStreamMode.value))
+  localStorage.setItem('Prompt_stream_mode', JSON.stringify(isStreamMode.value))
 }
 
 // 计算是否应该显示快捷回复（从第二个问题开始）
@@ -355,7 +355,7 @@ const cleanAIResponse = (response: string): string => {
 // 初始化对话（模块化设计）
 const initializeChat = async () => {
   // 加载流式模式设置
-  const savedStreamMode = localStorage.getItem('yprompt_stream_mode')
+  const savedStreamMode = localStorage.getItem('Prompt_stream_mode')
   if (savedStreamMode) {
     try {
       isStreamMode.value = JSON.parse(savedStreamMode)

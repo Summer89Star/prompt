@@ -89,7 +89,7 @@ export class PromptConfigManager {
 
   private saveToStorage(): void {
     try {
-      localStorage.setItem('yprompt_config', JSON.stringify(this.config))
+      localStorage.setItem('Prompt_config', JSON.stringify(this.config))
     } catch (error) {
       console.error('Failed to save prompt config to localStorage:', error)
     }
@@ -97,7 +97,7 @@ export class PromptConfigManager {
 
   private loadFromStorage(): void {
     try {
-      const saved = localStorage.getItem('yprompt_config')
+      const saved = localStorage.getItem('Prompt_config')
       if (saved) {
         const parsed = JSON.parse(saved)
         // 只加载用户自定义的内容，如果不存在则使用默认值

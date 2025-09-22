@@ -43,7 +43,7 @@ For example, if a variable is \`{{user_topic}}\`, you might include a sentence l
   // 获取流式模式设置（与ChatInterface保持同步）
   private getStreamMode(): boolean {
     try {
-      const savedStreamMode = localStorage.getItem('yprompt_stream_mode')
+      const savedStreamMode = localStorage.getItem('Prompt_stream_mode')
       return savedStreamMode ? JSON.parse(savedStreamMode) : true // 默认为true
     } catch (error) {
       return true // 默认为流式模式

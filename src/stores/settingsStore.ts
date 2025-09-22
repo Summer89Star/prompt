@@ -168,18 +168,18 @@ export const useSettingsStore = defineStore('settings', () => {
 
   // 保存设置到本地存储
   const saveSettings = () => {
-    localStorage.setItem('yprompt_providers', JSON.stringify(providers.value))
-    localStorage.setItem('yprompt_selected_provider', selectedProvider.value)
-    localStorage.setItem('yprompt_selected_model', selectedModel.value)
-    localStorage.setItem('yprompt_stream_mode', JSON.stringify(streamMode.value))
+    localStorage.setItem('Prompt_providers', JSON.stringify(providers.value))
+    localStorage.setItem('Prompt_selected_provider', selectedProvider.value)
+    localStorage.setItem('Prompt_selected_model', selectedModel.value)
+    localStorage.setItem('Prompt_stream_mode', JSON.stringify(streamMode.value))
   }
 
   // 从本地存储加载设置
   const loadSettings = () => {
-    const savedProviders = localStorage.getItem('yprompt_providers')
-    const savedProvider = localStorage.getItem('yprompt_selected_provider')
-    const savedModel = localStorage.getItem('yprompt_selected_model')
-    const savedStreamMode = localStorage.getItem('yprompt_stream_mode')
+    const savedProviders = localStorage.getItem('Prompt_providers')
+    const savedProvider = localStorage.getItem('Prompt_selected_provider')
+    const savedModel = localStorage.getItem('Prompt_selected_model')
+    const savedStreamMode = localStorage.getItem('Prompt_stream_mode')
 
     if (savedProviders) {
       try {
